@@ -64,10 +64,18 @@ inválido o repetido responde 400. La interfaz web final se abre en /.
 
 ## Operaciones locales verificables
 
-npm ci
-npm run lint
-npm run test:coverage
-npm start
+Desde la terminal de Ubuntu, ubicarse en el directorio raíz del repositorio
+inventario-devops y ejecutar los siguientes comandos en orden:
+
+    npm ci
+    npm run lint
+    npm run test:coverage
+    npm start
+
+Con el servidor iniciado, comprobar su estado en
+http://127.0.0.1:3000/health desde el navegador de la máquina virtual.
+En la fase web, acceder a http://127.0.0.1:3000/ para utilizar el inventario.
+Para detener el servidor local, presionar Ctrl+C en la terminal.
 
 GET /health responde {"estado":"ok","revision":"local"} al iniciar fuera de Docker.
 La fase infraestructura todavía no incorpora /productos ni el formulario.
